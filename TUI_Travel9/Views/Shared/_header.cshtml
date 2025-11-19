@@ -1,0 +1,32 @@
+﻿@using TUI_Travel9.Entities
+
+<header>
+    <nav class="navbar navbar-expand-sm navbar-light bg-white border-bottom shadow-sm mb-3">
+        <div class="container-fluid">
+            <a class="navbar-brand text-dark" asp-controller="Hotel" asp-action="Index">TUI_Travel9</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav flex-grow-1">
+
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" asp-controller="Hotel" asp-action="Index">All locations</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" asp-controller="Hotel" asp-action="Index" asp-route-countrytype="@CountryType.Coast">Coast</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" asp-controller="Hotel" asp-action="Index" asp-route-countrytype="@CountryType.Wallonia">Wallonia</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>

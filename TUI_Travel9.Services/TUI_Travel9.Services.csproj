@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TUI_Travel9.Domain\TUI_Travel9.Domain.csproj" />
+    <ProjectReference Include="..\TUI_Travel9.Repositories\TUI_Travel9.Repositories.csproj" />
+  </ItemGroup>
+
+</Project>
